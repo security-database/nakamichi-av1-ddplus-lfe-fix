@@ -1,0 +1,2 @@
+b133abd27c1e7e1d1992f0bab650ce9c2fe3dbdfccb313177ca44fcad9e9c397  Nakamichi AV1_v1_520265_20150330.upg
+b82ee64e722795d1ce6b758887ed1897d7454ba2cdac47f49f04ef2fa3de4ce5  Nakamichi AV1_v1_520265_LFEFIX.upg
